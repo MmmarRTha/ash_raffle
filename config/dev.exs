@@ -2,8 +2,8 @@ import Config
 
 # Configure your database
 config :ash_raffle, AshRaffle.Repo,
-  username: "postgres",
-  password: "postgres",
+  username: "backend_mn",
+  password: "fedoradb",
   hostname: "localhost",
   database: "ash_raffle_dev",
   stacktrace: true,

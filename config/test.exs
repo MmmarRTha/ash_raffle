@@ -6,8 +6,8 @@ import Config
 # to provide built-in test partitioning in CI environment.
 # Run `mix help test` for more information.
 config :ash_raffle, AshRaffle.Repo,
-  username: "postgres",
-  password: "postgres",
+  username: "backend_mn",
+  password: "fedoradb",
   hostname: "localhost",
   database: "ash_raffle_test#{System.get_env("MIX_TEST_PARTITION")}",
   pool: Ecto.Adapters.SQL.Sandbox,
